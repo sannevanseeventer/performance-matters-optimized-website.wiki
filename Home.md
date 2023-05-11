@@ -1,4 +1,4 @@
-### Welkom bij de wiki van The Web Is For Everyone!
+Welkom bij de wiki van The Web Is For Everyone!
 
 **🚏Vind je weg door het proces**
 
