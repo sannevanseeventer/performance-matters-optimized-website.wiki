@@ -14,4 +14,6 @@ Welkom bij de wiki van The Web Is For Everyone!
 
 📈 [Performance](https://github.com/sannevanseeventer/performance-matters-optimized-website/wiki/6.-Performance-%F0%9F%93%88) 
 
+🚶‍♀️ [Standups](https://github.com/sannevanseeventer/performance-matters-optimized-website/wiki/7.-Kampvuursessie-%F0%9F%94%A5) 
+
 🔥 [Kampvuursessie](https://github.com/sannevanseeventer/performance-matters-optimized-website/wiki/7.-Kampvuursessie-%F0%9F%94%A5) 
